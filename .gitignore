@@ -1,0 +1,11 @@
+*.swp
+*.exe
+node_modules
+playwright-report
+specs
+test-specs
+test-results
+test-download
+blob-report
+coverage
+tests/e2e/.auth/

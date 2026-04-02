@@ -1,0 +1,10 @@
+/*
+Copyright (c) 2025 Toshiba Digital Solutions Corporation.
+This source code is licensed under the MIT license.
+*/
+
+.container{max-width:600px;}
+.fs-7{font-size:0.75rem;}
+.input-group:has(input.is-valid) .input-group-text { border-color: var(--bs-form-valid-border-color); }
+.input-group:has(input.is-invalid) .input-group-text { border-color: var(--bs-form-invalid-border-color); }
+
