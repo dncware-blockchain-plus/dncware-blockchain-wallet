@@ -271,7 +271,6 @@ function check_access(access) {
 }
 
 async function show_proxy_scan({ chainsMap, trustorsMap }) {
-    var { default: jsQR } = await import('https://cdn.jsdelivr.net/npm/jsqr@1.4.0/+esm');
     document.querySelector('#top-bar [name=subtitle]').innerText = 'ProxyScan';
     document.querySelector('#bottom-bar').classList.remove('d-none');
     var root = document.querySelector('#root-container');
